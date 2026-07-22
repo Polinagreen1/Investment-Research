@@ -1,17 +1,31 @@
-# Investment-Research
-This repository contains financial modeling and valuation projects completed during my finance coursework.
+# 📈 Investment Research Portfolio
+
+Welcome! This repository showcases equity research reports and financial valuation models that demonstrate my skills in financial analysis, forecasting, and valuation.
 
 ## Projects
 
 ### Netflix DCF Valuation
-- Two-stage discounted cash flow model
-- Revenue forecasting
-- Financial statement forecasting
-- Terminal value analysis
-- WACC assumptions
+A two-stage discounted cash flow (DCF) valuation model for Netflix.
 
-### Netflix Research Report
+**Skills demonstrated**
+- Financial statement forecasting
+- Revenue forecasting
+- WACC estimation
+- Terminal value analysis
+- Enterprise and equity valuation
+
+📄 **Model:** [NFLX DCF Model.pdf](./NFLX%20DCF%20Model.pdf)
+
+---
+
+### Netflix Equity Research Report
+Comprehensive research supporting the valuation assumptions.
+
+**Topics covered**
 - Industry analysis
-- Growth assumptions
+- Revenue growth assumptions
 - Competitive landscape
 - Financial outlook
+- Key risks and opportunities
+
+📄 **Report:** [Netflix Project.pdf](./Netflix%20Project.pdf)
